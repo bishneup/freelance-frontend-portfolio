@@ -1,9 +1,7 @@
-# Frontend portfolio — demonstration site
+# Contact-free frontend portfolio
 
-Six static pages: a developer portfolio and five fictional project demos. These are AI-assisted samples, not paid client projects. Review, personalize and understand the code before publishing. No live booking, contact submission or checkout occurs. All artwork is original local SVG; the shop bundles legacy React 16 and should be upgraded before production use.
+Live demo: https://bishrim-frontend-demos.netlify.app/
 
-## Preview
-From this directory run `py -m http.server 8000` on Windows or `python3 -m http.server 8000` elsewhere. Open `http://localhost:8000/`.
+Independent AI-assisted practice projects. No paid client work is claimed. This folder contains no off-platform contact links or contact details in its resume. Forms and transactions are simulated. The shop still uses legacy React 16 and needs modernization before any production use.
 
-## Publish
-This directory alone is the deployable site. The private resume drafts and profile materials are intentionally excluded. After review, create a repository in your own GitHub account and push the files, then enable Pages from the main branch if eligible under GitHub's terms. Use only verified public URLs in your resume. This is a contact-free demonstration portfolio, not a storefront or payment service.
+Use `node preview-server.cjs` in this folder to preview it locally. Requires Node.js, no package installation. Publish this folder alone to the dedicated demo site.
